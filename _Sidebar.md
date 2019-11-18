@@ -1,4 +1,4 @@
-[Serde Version](https://github.com/fredpointzero/serde-version/wiki/Serde-Version)
+[Serde Version](https://github.com/fredpointzero/serde-version/wiki/Home)
 
-- [Unsupported Features](https://github.com/fredpointzero/serde-version/wiki/Unsupported-features)
-- [Design](https://github.com/fredpointzero/serde-version/wiki/Design)
+- [[Unsupported Features|Unsupported-features]]
+- [[Design|Design]]
